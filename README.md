@@ -40,7 +40,7 @@ Connect with me:
 <p align="center">
 <a href="https://x.com/IceCubesFilms" target="blank"><img align="center" src="https://skillicons.dev/icons?i=twitter" alt="icqcube" height="50" width="50" /></a>
 <a href="mailto:icqcubebusiness@gmail.com" target="blank"><img align="center" src="https://skillicons.dev/icons?i=gmail" alt="icqcube" height="50" width="50" /></a>
-<a href="https://mixedmc.com/discord" target="blank"><img align="center" src="https://skillicons.dev/icons?i=discord" alt="icqcube" height="50" width="50" /></a>
+<a href="https://discord.com/invite/zUH8Wm74Jn" target="blank"><img align="center" src="https://skillicons.dev/icons?i=discord" alt="icqcube" height="50" width="50" /></a>
 </p>
 
 
