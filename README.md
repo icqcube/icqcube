@@ -1,5 +1,5 @@
 <h1 align="center">
-Hey there! <img src="/assets/widgets/emojis/teacup.png" width="30">
+Di Molto! <img src="/assets/widgets/emojis/teacup.png" width="30">
 </h1>
 
 <p align="center">
@@ -12,7 +12,7 @@ I'm icqcube, a self-taught visual development artist, game asset artist & creati
 Anchor Games
 </h2>
 
-I am currently the founder and creative director at Anchor Games, a developing Minecraft: Bedrock Edition minigames server aimed to bring refreshing new content with replayability and flexibility to implement player's suggestions and feedback. 
+I am currently the founder and creative lead at Anchor Games, a developing Minecraft: Bedrock Edition minigames server aimed to bring refreshing new content with replayability and flexibility to implement player's suggestions and feedback. 
 
 <div align="center">
 
