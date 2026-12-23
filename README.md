@@ -1,9 +1,9 @@
 <h1 align="center">
-Di Molto! <img src="/assets/widgets/emojis/teacup.png" width="30">
+<img src="/assets/widgets/emojis/dimolto.png" width="150">
 </h1>
 
 <p align="center">
-I'm icqcube, a self-taught visual development artist, game asset artist & creative director
+Hey there! I'm icqcube, a self-taught visual development artist, game asset artist & creative director
 </p>
 
 <br />
