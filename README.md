@@ -1,5 +1,5 @@
 <h1 align="center">
-<img src="/assets/widgets/emojis/dimolto.png" width="150">
+<img src="/assets/widgets/emojis/dimolto.png" width="200">
 </h1>
 
 <p align="center">
@@ -9,7 +9,7 @@ Hey there! I'm icqcube, a self-taught visual development artist, game asset arti
 <br />
 
 <h2 align="center">
-<img src="/assets/widgets/emojis/anchorprototypelogo.png" width="300">
+<img src="/assets/widgets/emojis/anchorprototypelogo.png" width="200">
 </h2>
 
 I am currently the founder and creative lead at Anchor Games, a developing Minecraft: Bedrock Edition minigames server aimed to bring refreshing new content with replayability and flexibility to implement player's suggestions and feedback. 
